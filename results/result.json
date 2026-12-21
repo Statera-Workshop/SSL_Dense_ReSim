@@ -1,0 +1,17 @@
+{
+ "name": "ssl_resim",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2039,
+ "chance": 0.1503,
+ "first10_loss": 2.71829,
+ "last10_loss": 1.19556,
+ "gpu_h": 0.133,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 14:22",
+ "notes": "ReSim (Xiao et al. 2021): a random window inside the overlap of the two views, RoIAlign on the layer3 map, InfoNCE (tau 0.2) across the batch against a momentum encoder + global InfoNCE. Workshop: one level (paper: several FPN levels), in-batch negatives (no queue); pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
